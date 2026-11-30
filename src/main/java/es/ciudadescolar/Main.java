@@ -32,9 +32,51 @@ public class Main {
         }else{
             LOG.info("Listado de todos los alumnos en la BD");
             for(Alumno al: alumnosEnBD){
-            LOG.info(al.toString());
+                LOG.info(al.toString());
+            }
         }
+
+        Direccion direccionAlumno2 = new Direccion("Calle No existente", 1, 28100);
+        Alumno alumno2 = new Alumno(103, "Juan Fernandez", "IES Ciudad Escolar", direccionAlumno2);
+
+        Direccion direccionAlumno3 = new Direccion("Calle Inventada", 4, 28110);
+        Alumno alumno3 = new Alumno(104, "Sofia Gallego", "IES Ciudad Escolar", direccionAlumno3);
+
+        if(dbManager.guardarDosAlumno(alumno2, alumno3)){
+            LOG.info("Guardado alumno ["+alumno2+"] y ["+alumno3+"]");
         }
+
+        alumnosEnBD = dbManager.getTodosAlumnos();
+        if(alumnosEnBD.isEmpty()){
+            LOG.warn("Noexiste ningun alumno guardado en la BD");
+        }else{
+            LOG.info("Listado de todos los alumnos en la BD");
+            for(Alumno al: alumnosEnBD){
+                LOG.info(al.toString());
+            }
+        }
+
+
+        Direccion direccionAlumno4 = new Direccion("Calle No existente 2", 4, 28102);
+        Alumno alumno4 = new Alumno(105, "Paco Garcia", "IES Ciudad Escolar", direccionAlumno4);
+
+        Direccion direccionAlumno5 = new Direccion("Calle Inventada 2", 2, 28105);
+        Alumno alumno5 = new Alumno(106, "Andrea Martinez", "IES Ciudad Escolar", direccionAlumno5);
+
+        if(dbManager.guardarDosAlumnoRollback(alumno4, alumno5)){
+            LOG.info("Guardado alumno ["+alumno4+"] y ["+alumno5+"]");
+        }
+
+        alumnosEnBD = dbManager.getTodosAlumnos();
+        if(alumnosEnBD.isEmpty()){
+            LOG.warn("Noexiste ningun alumno guardado en la BD");
+        }else{
+            LOG.info("Listado de todos los alumnos en la BD");
+            for(Alumno al: alumnosEnBD){
+                LOG.info(al.toString());
+            }
+        }
+
         // Alumno al = dbManager.getAlumnoPorExpediente(101);
         // if(al != null){
         //     LOG.info("Recuperado alumno con expediente 101");

@@ -174,13 +174,44 @@ public class DboManager {
         }
     }
 
+
     /**
      * Crear un metodo que guarde transaccionalmente dos alumnos
      */
+    public boolean guardarDosAlumno(Alumno al1, Alumno al2){
+        boolean estado = false;
+        try {
+            db.store(al1);
+            db.store(al2);
+            commit();
+            LOG.debug("Se ha guardado bien el alumno o el objeto alumo ["+al1+"] y ["+al2+"]");
+            estado = true;
+        } catch (Exception e) {
+            rollback();
+            LOG.error("Error durante el almacenamiento del objeto alumno ["+al1+"] y ["+al2+"]" + e.getMessage());
+        }
+        return estado;
+    }
 
     /**
      * Crear un segundo metodo que guarde transaccionalmente dos alumnos y evidenciar el rollback:
      * Antes del commit correspondiente podriamos disparar una excepcion:
      * throw new RunTimeEsception("Error inventado")
      */
+     public boolean guardarDosAlumnoRollback(Alumno al1, Alumno al2){
+        boolean estado = false;
+        try {
+            db.store(al1);
+            db.store(al2);
+            commit();
+
+            throw new RuntimeException("Error inventado");
+            // LOG.debug("Se ha guardado bien el alumno o el objeto alumo ["+al1+"] y ["+al2+"]");
+            // estado = true;
+        } catch (Exception e) {
+            rollback();
+            LOG.error("Error durante el almacenamiento del objeto alumno ["+al1+"] y ["+al2+"] " + e.getMessage());
+        }
+        return estado;
+    }
 }
