@@ -1,0 +1,34 @@
+2026-11-30 09:42:07,127 [main] DEBUG es.ciudadescolar.DboManager              - Abierta la BD asociada al fichero [C:\Users\alumno\Documents\AADD-Ivan\bbddoo2627\alumnos.db4o]
+2026-11-30 09:42:07,132 [main] DEBUG es.ciudadescolar.DboManager              - Se ha guardado bien el alumno o el objeto alumo [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 09:42:07,132 [main] INFO  es.ciudadescolar.Main                    - Guardado alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 09:42:07,135 [main] DEBUG es.ciudadescolar.DboManager              - Alumno recuperado con expediente [101]
+2026-11-30 09:42:07,135 [main] INFO  es.ciudadescolar.Main                    - Recuperado alumno con expediente 101
+2026-11-30 09:42:07,135 [main] WARN  es.ciudadescolar.DboManager              - El alumno consultado con expediente [102] no se ha localizado en la BD
+2026-11-30 09:42:07,135 [main] INFO  es.ciudadescolar.Main                    - No recuperado alumno con expediente 102
+2026-11-30 09:42:07,138 [main] DEBUG es.ciudadescolar.DboManager              - Se ha borrado correctamente el alumno indicado
+2026-11-30 09:42:07,138 [main] INFO  es.ciudadescolar.Main                    - Borrado el alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 09:42:07,138 [main] INFO  es.ciudadescolar.Main                    - Las operaciones previas han sido tal y como esperabamos
+2026-11-30 09:42:07,142 [main] DEBUG es.ciudadescolar.DboManager              - Cerrada correctamente la BD
+2026-11-30 09:42:07,143 [main] DEBUG es.ciudadescolar.Main                    - Cerrada la BD correctamente
+2026-11-30 10:55:25,045 [main] WARN  es.ciudadescolar.DboManager              - Se procede a borrar la BD existente
+2026-11-30 10:55:25,132 [main] DEBUG es.ciudadescolar.DboManager              - Abierta la BD asociada al fichero [C:\Users\alumno\Documents\AADD-Ivan\bbddoo2627\alumnos.db4o]
+2026-11-30 10:55:25,135 [main] DEBUG es.ciudadescolar.DboManager              - Se ha guardado bien el alumno o el objeto alumo [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 10:55:25,137 [main] DEBUG es.ciudadescolar.DboManager              - Se ha realizado commit de las acciones pendientes
+2026-11-30 10:55:25,137 [main] INFO  es.ciudadescolar.Main                    - Guardado alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar]]
+2026-11-30 10:55:25,141 [main] DEBUG es.ciudadescolar.DboManager              - Se ha realizado commit de las acciones pendientes
+2026-11-30 10:55:25,143 [main] INFO  es.ciudadescolar.Main                    - Se ha cambiado de nombre al Alumno: 101 a Mario Perez
+2026-11-30 10:55:25,143 [main] INFO  es.ciudadescolar.Main                    - Listado de todos los alumnos en la BD
+2026-11-30 10:55:25,143 [main] INFO  es.ciudadescolar.Main                    - Alumno [expediente=101, nombre=Mario Perez, instituto=IES Ciudad Escolar]
+2026-11-30 10:55:25,146 [main] DEBUG es.ciudadescolar.DboManager              - Cerrada correctamente la BD
+2026-11-30 10:55:25,146 [main] DEBUG es.ciudadescolar.Main                    - Cerrada la BD correctamente
+2026-11-30 11:11:02,959 [main] WARN  es.ciudadescolar.DboManager              - Se procede a borrar la BD existente
+2026-11-30 11:11:03,042 [main] DEBUG es.ciudadescolar.DboManager              - Abierta la BD asociada al fichero [C:\Users\alumno\Documents\AADD-Ivan\bbddoo2627\alumnos.db4o]
+2026-11-30 11:11:03,047 [main] DEBUG es.ciudadescolar.DboManager              - Se ha realizado commit de las acciones pendientes
+2026-11-30 11:11:03,049 [main] DEBUG es.ciudadescolar.DboManager              - Se ha guardado bien el alumno o el objeto alumo [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar, direccion=Direccion [calle=Calle Miguel Hernandez, num=2, cp=28102]]]
+2026-11-30 11:11:03,049 [main] INFO  es.ciudadescolar.Main                    - Guardado alumno [Alumno [expediente=101, nombre=Paco Sanz, instituto=IES Ciudad Escolar, direccion=Direccion [calle=Calle Miguel Hernandez, num=2, cp=28102]]]
+2026-11-30 11:11:03,053 [main] DEBUG es.ciudadescolar.DboManager              - Se ha realizado commit de las acciones pendientes
+2026-11-30 11:11:03,054 [main] INFO  es.ciudadescolar.Main                    - Se ha cambiado de nombre al Alumno: 101 a Mario Perez
+2026-11-30 11:11:03,054 [main] INFO  es.ciudadescolar.Main                    - Listado de todos los alumnos en la BD
+2026-11-30 11:11:03,054 [main] INFO  es.ciudadescolar.Main                    - Alumno [expediente=101, nombre=Mario Perez, instituto=IES Ciudad Escolar, direccion=Direccion [calle=Calle Miguel Hernandez, num=2, cp=28102]]
+2026-11-30 11:11:03,057 [main] DEBUG es.ciudadescolar.DboManager              - Cerrada correctamente la BD
+2026-11-30 11:11:03,057 [main] DEBUG es.ciudadescolar.Main                    - Cerrada la BD correctamente
